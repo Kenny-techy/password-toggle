@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Toggle</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="form-container">
+      <h1>Login</h1>
+      <p>Enter your credentials</p>
+      <form>
+        <div class="input-group">
+          <label for="emailInput">Email</label>
+          <input type="text" id="emailInput" placeholder="you@example.com" required/>
+        </div>
+        <div class="input-group">
+          <label for="passwordInput">Password</label>
+          <div class="password-container">
+            <input
+              type="password"
+              id="passwordInput"
+              placeholder="Enter password"
+              required
+            />
+            <button id="togglePasswordBtn" type="button">
+              <i class="fa-regular fa-eye"></i>
+            </button>
+          </div>
+        </div>
+        <button class="sign-in-button">Sign In</button>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
